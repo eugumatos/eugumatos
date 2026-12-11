@@ -17,7 +17,7 @@ Building products that scale — from pixels to infrastructure.
 
 I'm a Fullstack Software Engineer with **8+ years** building and leading engineering across frontend and backend — shipping real features in real production for global companies.
 
-- 🏗️ **5+ years** with React/Next.js and Node.js (Express, NestJS)
+- 🏗️ **9+ years** with React/Next.js and Node.js (Express, NestJS)
 - 🧠 AI-powered features with **OpenAI API & Claude (Anthropic)**
 - 🌍 Currently building a **global SaaS ecosystem** at Zion Church (multi-tenant platform, mobile app, e-ticketing)
 - 📈 Previously at **Webmotors** (26M+ users) and **AB InBev BEES** (2M+ users, 10+ countries)
